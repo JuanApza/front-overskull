@@ -1,38 +1,31 @@
-# front-over
+# Front-Over - Sistema de Gestión de Inventario
 
-This template should help get you started developing with Vue 3 in Vite.
+Aplicación web frontend desarrollada con Vue 3 + Vite para la gestión de categorías y productos.
 
-## Recommended IDE Setup
+## 🚀 Tecnologías
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- **Vue 3** - Framework JavaScript progresivo
+- **Vite** - Build tool y dev server
+- **Vue Router** - Enrutamiento SPA
+- **Pinia** - Gestión de estado
+- **Axios** - Cliente HTTP
+- **Tailwind CSS** - Framework CSS utility-first
+- **Vue DevTools** - Herramientas de desarrollo
 
-## Recommended Browser Setup
+## 📋 Requisitos Previos
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- Node.js (v18 o superior)
+- npm o yarn
+- Backend API corriendo en `http://localhost:8000`
 
-## Customize configuration
+## 🔧 Instalación
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+```bash
+# Clonar el repositorio
+git clone <url-del-repositorio>
 
-## Project Setup
+# Navegar al directorio
+cd front-over
 
-```sh
+# Instalar dependencias
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
